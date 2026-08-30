@@ -1,0 +1,28 @@
+/* Tablet */
+
+@media (max-width: 900px) {
+    .container {
+        width: 94%;
+    }
+}
+
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .container {
+        width: 92%;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+
+    .btn {
+        width: 100%;
+    }
+}
