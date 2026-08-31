@@ -15,6 +15,8 @@ function loadNavbar() {
                     <a href="../index.html">Home</a>
                     <a href="../pages/search.html">Search</a>
                     <a href="../pages/report.html">Report</a>
+                    
+                    <a href="../pages/register.html">Register</a>
                     <a href="../pages/login.html">Login</a>
                 </nav>
 
