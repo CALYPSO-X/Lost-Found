@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | Lost & Found</title>
+
+    <link rel="stylesheet" href="../css/variables.css">
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/navbar.css">
+</head>
+
+<body>
+
+    <div id="navbar"></div>
+
+    <main class="dashboard-page">
+
+        <div class="container">
+
+            <header class="page-header">
+                <h1>Dashboard</h1>
+                <p>Manage your lost and found activity.</p>
+            </header>
+
+            <!-- Statistics -->
+
+            <section class="stats-grid">
+
+                <div class="card stat-card">
+                    <span>Lost Items</span>
+                    <strong id="lostCount">0</strong>
+                </div>
+
+                <div class="card stat-card">
+                    <span>Found Items</span>
+                    <strong id="foundCount">0</strong>
+                </div>
+
+                <div class="card stat-card">
+                    <span>Possible Matches</span>
+                    <strong id="matchCount">0</strong>
+                </div>
+
+                <div class="card stat-card">
+                    <span>Claims</span>
+                    <strong id="claimCount">0</strong>
+                </div>
+
+            </section>
+
+
+            <!-- Quick Actions -->
+
+            <section class="dashboard-section">
+
+                <h2>Quick Actions</h2>
+
+                <div class="action-grid">
+
+                    <a href="report.html" class="card action-card">
+                        <span class="action-icon">📋</span>
+                        <h3>Report Item</h3>
+                        <p>Report a lost or found item.</p>
+                    </a>
+
+                    <a href="search.html" class="card action-card">
+                        <span class="action-icon">🔎</span>
+                        <h3>Search Items</h3>
+                        <p>Find reported lost and found items.</p>
+                    </a>
+
+                    <a href="my-reports.html" class="card action-card">
+                        <span class="action-icon">📁</span>
+                        <h3>My Reports</h3>
+                        <p>View and manage your reports.</p>
+                    </a>
+
+                </div>
+
+            </section>
+
+
+            <!-- Recent Reports -->
+
+            <section class="dashboard-section">
+
+                <div class="section-title">
+                    <h2>Recent Reports</h2>
+
+                    <a href="my-reports.html">
+                        View All
+                    </a>
+                </div>
+
+                <div id="recentReports" class="reports-list">
+
+                    <div class="card empty-state">
+                        <p>No reports available yet.</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <script src="../js/components/navbar.js"></script>
+    <script src="../js/pages/dashboard.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Search Items | Lost & Found</title>
+
+    <link rel="stylesheet" href="../css/variables.css">
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/navbar.css">
+</head>
+
+<body>
+
+    <div id="navbar"></div>
+
+    <main class="search-page">
+
+        <div class="container">
+
+            <header class="page-header">
+                <h1>Find an Item</h1>
+                <p>Search through lost and found reports.</p>
+            </header>
+
+            <section class="card search-box">
+
+                <div class="search-input">
+                    <input
+                        type="search"
+                        id="searchInput"
+                        placeholder="Search item name or description..."
+                    >
+
+                    <button
+                        class="btn btn-primary"
+                        id="searchBtn"
+                    >
+                        Search
+                    </button>
+                </div>
+
+                <div class="filter-grid">
+
+                    <select id="typeFilter">
+                        <option value="">All Types</option>
+                        <option value="lost">Lost</option>
+                        <option value="found">Found</option>
+                    </select>
+
+                    <select id="categoryFilter">
+                        <option value="">All Categories</option>
+                        <option value="electronics">Electronics</option>
+                        <option value="documents">Documents</option>
+                        <option value="wallet">Wallet</option>
+                        <option value="keys">Keys</option>
+                        <option value="bags">Bags</option>
+                        <option value="clothing">Clothing</option>
+                        <option value="other">Other</option>
+                    </select>
+
+                    <input
+                        type="text"
+                        id="locationFilter"
+                        placeholder="Location"
+                    >
+
+                    <input
+                        type="date"
+                        id="dateFilter"
+                    >
+
+                </div>
+
+            </section>
+
+
+            <section class="results-section">
+
+                <div class="section-title">
+                    <h2>Results</h2>
+                    <span id="resultCount">0 items</span>
+                </div>
+
+                <div
+                    id="searchResults"
+                    class="item-grid"
+                >
+                    <div class="card empty-state">
+                        <p>Search for an item to see results.</p>
+                    </div>
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <script src="../js/components/navbar.js"></script>
+    <script src="../js/pages/search.js"></script>
+
+</body>
+</html>

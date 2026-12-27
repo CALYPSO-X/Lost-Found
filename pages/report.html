@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Report Item | Lost & Found</title>
+
+    <link rel="stylesheet" href="../css/variables.css">
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/navbar.css">
+</head>
+
+<body>
+
+    <div id="navbar"></div>
+
+    <main class="report-page">
+
+        <div class="container">
+
+            <div class="page-header">
+                <h1>Report an Item</h1>
+                <p>Help someone find their lost item.</p>
+            </div>
+
+            <section class="card report-card">
+
+                <form id="reportForm">
+
+                    <div class="report-type">
+
+                        <label>
+                            <input
+                                type="radio"
+                                name="reportType"
+                                value="lost"
+                                checked
+                            >
+                            I Lost Something
+                        </label>
+
+                        <label>
+                            <input
+                                type="radio"
+                                name="reportType"
+                                value="found"
+                            >
+                            I Found Something
+                        </label>
+
+                    </div>
+
+
+                    <div class="form-group">
+                        <label for="itemName">Item Name</label>
+
+                        <input
+                            type="text"
+                            id="itemName"
+                            name="itemName"
+                            placeholder="e.g. Black Wallet"
+                            required
+                        >
+                    </div>
+
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+                            <label for="category">Category</label>
+
+                            <select id="category" name="category" required>
+
+                                <option value="">
+                                    Select category
+                                </option>
+
+                                <option value="electronics">
+                                    Electronics
+                                </option>
+
+                                <option value="documents">
+                                    Documents
+                                </option>
+
+                                <option value="wallet">
+                                    Wallet
+                                </option>
+
+                                <option value="keys">
+                                    Keys
+                                </option>
+
+                                <option value="bags">
+                                    Bags
+                                </option>
+
+                                <option value="clothing">
+                                    Clothing
+                                </option>
+
+                                <option value="other">
+                                    Other
+                                </option>
+
+                            </select>
+                        </div>
+
+
+                        <div class="form-group">
+                            <label for="date">Date</label>
+
+                            <input
+                                type="date"
+                                id="date"
+                                name="date"
+                                required
+                            >
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="location">
+                            Location
+                        </label>
+
+                        <input
+                            type="text"
+                            id="location"
+                            name="location"
+                            placeholder="Where was it lost/found?"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="description">
+                            Description
+                        </label>
+
+                        <textarea
+                            id="description"
+                            name="description"
+                            rows="5"
+                            placeholder="Describe the item..."
+                            required
+                        ></textarea>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="image">
+                            Item Image
+                        </label>
+
+                        <input
+                            type="file"
+                            id="image"
+                            name="image"
+                            accept="image/*"
+                        >
+
+                        <small>
+                            Upload a clear image of the item.
+                        </small>
+
+                    </div>
+
+
+                    <button
+                        type="submit"
+                        class="btn btn-primary"
+                    >
+                        Submit Report
+                    </button>
+
+                </form>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <script src="../js/components/navbar.js"></script>
+    <script src="../js/pages/report.js"></script>
+
+</body>
+</html>
